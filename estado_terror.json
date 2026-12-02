@@ -374,10 +374,12 @@
     "El alienígena del cerro de Los Pinos, Colima",
     "El encuentro cercano en el desierto de Altar, Sonora",
     "El objeto maldito del mercado de Tonalá, Jalisco",
-    "El fantasma de la Catedral de Colima"
+    "El fantasma de la Catedral de Colima",
+    "El duende del callejón de la Luz en Guanajuato",
+    "El fantasma del puente de San Luis, San Luis Potosí"
   ],
-  "ultimo_tema": "El fantasma de la Catedral de Colima",
+  "ultimo_tema": "El fantasma del puente de San Luis, San Luis Potosí",
   "reintentar_en_siguiente": false,
-  "ultima_publicacion_exitosa": "2026-11-19T22:11:46.843431",
+  "ultima_publicacion_exitosa": "2026-12-02T12:30:50.847014",
   "ultimo_intento_fallido": null
 }
