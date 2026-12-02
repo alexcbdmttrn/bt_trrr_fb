@@ -376,10 +376,12 @@
     "El objeto maldito del mercado de Tonalá, Jalisco",
     "El fantasma de la Catedral de Colima",
     "El duende del callejón de la Luz en Guanajuato",
-    "El fantasma del puente de San Luis, San Luis Potosí"
+    "El fantasma del puente de San Luis, San Luis Potosí",
+    "La casa de la Sombra en San Cristóbal de las Casas, Chiapas",
+    "Las luces de la cascada de Agua Azul, Chiapas"
   ],
-  "ultimo_tema": "El fantasma del puente de San Luis, San Luis Potosí",
+  "ultimo_tema": "Las luces de la cascada de Agua Azul, Chiapas",
   "reintentar_en_siguiente": false,
-  "ultima_publicacion_exitosa": "2026-12-02T12:30:50.847014",
+  "ultima_publicacion_exitosa": "2026-12-02T17:00:27.121482",
   "ultimo_intento_fallido": null
 }
