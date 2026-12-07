@@ -388,10 +388,12 @@
     "El platillo volador sobre el Cerro de la Silla, Nuevo León",
     "La sombra del cerro del Águila, Estado de México",
     "La bruja del Cerro de la Sombra, Morelia, Michoacán",
-    "El ánima sola de la vieja estación, Torreón, Coahuila"
+    "El ánima sola de la vieja estación, Torreón, Coahuila",
+    "La sombra del Acueducto de los Sabios en Querétaro",
+    "El fantasma del hotel de los muertos, Cancún"
   ],
-  "ultimo_tema": "El ánima sola de la vieja estación, Torreón, Coahuila",
+  "ultimo_tema": "El fantasma del hotel de los muertos, Cancún",
   "reintentar_en_siguiente": false,
-  "ultima_publicacion_exitosa": "2026-12-07T02:49:11.218457",
+  "ultima_publicacion_exitosa": "2026-12-07T09:01:14.906127",
   "ultimo_intento_fallido": null
 }
