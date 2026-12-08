@@ -390,10 +390,12 @@
     "La bruja del Cerro de la Sombra, Morelia, Michoacán",
     "El ánima sola de la vieja estación, Torreón, Coahuila",
     "La sombra del Acueducto de los Sabios en Querétaro",
-    "El fantasma del hotel de los muertos, Cancún"
+    "El fantasma del hotel de los muertos, Cancún",
+    "La llorona de Coatepec, Veracruz",
+    "El nahual del Cerro del Estribo, Morelia, Michoacán"
   ],
-  "ultimo_tema": "El fantasma del hotel de los muertos, Cancún",
+  "ultimo_tema": "El nahual del Cerro del Estribo, Morelia, Michoacán",
   "reintentar_en_siguiente": false,
-  "ultima_publicacion_exitosa": "2026-12-07T09:01:14.906127",
+  "ultima_publicacion_exitosa": "2026-12-08T03:34:44.550856",
   "ultimo_intento_fallido": null
 }
