@@ -394,10 +394,12 @@
     "La llorona de Coatepec, Veracruz",
     "El nahual del Cerro del Estribo, Morelia, Michoacán",
     "El ovni sobre la playa de Manzanillo, Colima",
-    "El duende del callejón del Dragón en Guanajuato"
+    "El duende del callejón del Dragón en Guanajuato",
+    "La sombra del Templo de la Luna en Teotihuacán",
+    "La casa del espanto de la calle de los Muertos en Puebla"
   ],
-  "ultimo_tema": "El duende del callejón del Dragón en Guanajuato",
+  "ultimo_tema": "La casa del espanto de la calle de los Muertos en Puebla",
   "reintentar_en_siguiente": false,
-  "ultima_publicacion_exitosa": "2026-12-08T07:15:24.759253",
+  "ultima_publicacion_exitosa": "2026-12-08T11:20:56.973402",
   "ultimo_intento_fallido": null
 }
