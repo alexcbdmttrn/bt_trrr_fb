@@ -406,10 +406,12 @@
     "La casa embrujada de la colonia Roma, CDMX",
     "El aparecido del Museo de la Ciudad, Cuernavaca",
     "El aparecido del Cerro de la Silla en Monterrey",
-    "El monstruo del Cerro del Muerto, Aguascalientes, Aguascalientes"
+    "El monstruo del Cerro del Muerto, Aguascalientes, Aguascalientes",
+    "La mujer del malecón de Boca del Río, Veracruz",
+    "La bruja del mercado de Campeche"
   ],
-  "ultimo_tema": "El monstruo del Cerro del Muerto, Aguascalientes, Aguascalientes",
+  "ultimo_tema": "La bruja del mercado de Campeche",
   "reintentar_en_siguiente": false,
-  "ultima_publicacion_exitosa": "2026-12-11T11:02:38.775883",
+  "ultima_publicacion_exitosa": "2026-12-11T15:52:38.329591",
   "ultimo_intento_fallido": null
 }
