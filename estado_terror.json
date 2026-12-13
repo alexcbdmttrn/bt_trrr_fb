@@ -418,10 +418,12 @@
     "El monstruo del Río Santiago, Nayarit",
     "El fantasma del Casco de la Hacienda de los Morales, Polanco, CDMX",
     "El vampiro de la Colonia Condesa, Ciudad de México",
-    "El aparecido del Cerro del Borrego, Matamoros"
+    "El aparecido del Cerro del Borrego, Matamoros",
+    "El charro de la carretera a Parras, Coahuila",
+    "El nahual del volcán de Colima"
   ],
-  "ultimo_tema": "El aparecido del Cerro del Borrego, Matamoros",
+  "ultimo_tema": "El nahual del volcán de Colima",
   "reintentar_en_siguiente": false,
-  "ultima_publicacion_exitosa": "2026-12-13T09:16:19.559509",
+  "ultima_publicacion_exitosa": "2026-12-13T13:57:42.061846",
   "ultimo_intento_fallido": null
 }
