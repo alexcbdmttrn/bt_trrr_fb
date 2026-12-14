@@ -420,10 +420,12 @@
     "El vampiro de la Colonia Condesa, Ciudad de México",
     "El aparecido del Cerro del Borrego, Matamoros",
     "El charro de la carretera a Parras, Coahuila",
-    "El nahual del volcán de Colima"
+    "El nahual del volcán de Colima",
+    "El nahual de la Barranca de Chihuahua, Chihuahua, Chihuahua",
+    "El monstruo de la Laguna de Chacahua, Oaxaca"
   ],
-  "ultimo_tema": "El nahual del volcán de Colima",
+  "ultimo_tema": "El monstruo de la Laguna de Chacahua, Oaxaca",
   "reintentar_en_siguiente": false,
-  "ultima_publicacion_exitosa": "2026-12-13T13:57:42.061846",
+  "ultima_publicacion_exitosa": "2026-12-14T05:07:53.517064",
   "ultimo_intento_fallido": null
 }
