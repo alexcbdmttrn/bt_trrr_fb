@@ -424,10 +424,12 @@
     "El nahual de la Barranca de Chihuahua, Chihuahua, Chihuahua",
     "El monstruo de la Laguna de Chacahua, Oaxaca",
     "La llorona de la laguna de Jalapa, Tabasco",
-    "El fantasma del Palacio de Gobierno de San Luis Potosí"
+    "El fantasma del Palacio de Gobierno de San Luis Potosí",
+    "El aparecido del Lago de Chapala, Jalisco",
+    "La mujer del manicomio de La Castañeda, CDMX"
   ],
-  "ultimo_tema": "El fantasma del Palacio de Gobierno de San Luis Potosí",
+  "ultimo_tema": "La mujer del manicomio de La Castañeda, CDMX",
   "reintentar_en_siguiente": false,
-  "ultima_publicacion_exitosa": "2026-12-14T09:40:47.539924",
+  "ultima_publicacion_exitosa": "2026-12-14T14:58:41.930567",
   "ultimo_intento_fallido": null
 }
