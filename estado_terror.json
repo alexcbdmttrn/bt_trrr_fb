@@ -422,10 +422,12 @@
     "El charro de la carretera a Parras, Coahuila",
     "El nahual del volcán de Colima",
     "El nahual de la Barranca de Chihuahua, Chihuahua, Chihuahua",
-    "El monstruo de la Laguna de Chacahua, Oaxaca"
+    "El monstruo de la Laguna de Chacahua, Oaxaca",
+    "La llorona de la laguna de Jalapa, Tabasco",
+    "El fantasma del Palacio de Gobierno de San Luis Potosí"
   ],
-  "ultimo_tema": "El monstruo de la Laguna de Chacahua, Oaxaca",
+  "ultimo_tema": "El fantasma del Palacio de Gobierno de San Luis Potosí",
   "reintentar_en_siguiente": false,
-  "ultima_publicacion_exitosa": "2026-12-14T05:07:53.517064",
+  "ultima_publicacion_exitosa": "2026-12-14T09:40:47.539924",
   "ultimo_intento_fallido": null
 }
