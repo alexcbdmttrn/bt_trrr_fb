@@ -448,10 +448,12 @@
     "La mujer del puente de Zapopan, Jalisco",
     "El fantasma del Palacio Municipal de Morelia",
     "El duende de la plaza de armas, Oaxaca",
-    "El fantasma del puerto de San Blas, Nayarit"
+    "El fantasma del puerto de San Blas, Nayarit",
+    "La casa del espanto de la calle de los Fantasmas en Oaxaca",
+    "El charro de la carretera a Toluca"
   ],
-  "ultimo_tema": "El fantasma del puerto de San Blas, Nayarit",
+  "ultimo_tema": "El charro de la carretera a Toluca",
   "reintentar_en_siguiente": false,
-  "ultima_publicacion_exitosa": "2026-12-18T00:57:41.787512",
+  "ultima_publicacion_exitosa": "2026-12-18T05:59:05.329151",
   "ultimo_intento_fallido": null
 }
