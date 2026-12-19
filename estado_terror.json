@@ -454,10 +454,12 @@
     "El alienígena del cerro de las Campanas, Querétaro",
     "El charro de la carretera a Guadalajara",
     "El ovni sobre el Volcán de Colima",
-    "El charro de la carretera a Tepic"
+    "El charro de la carretera a Tepic",
+    "La sombra de la Catedral Metropolitana, CDMX",
+    "La bruja del mercado de la Merced en CDMX"
   ],
-  "ultimo_tema": "El charro de la carretera a Tepic",
+  "ultimo_tema": "La bruja del mercado de la Merced en CDMX",
   "reintentar_en_siguiente": false,
-  "ultima_publicacion_exitosa": "2026-12-19T00:51:40.388869",
+  "ultima_publicacion_exitosa": "2026-12-19T05:47:55.039260",
   "ultimo_intento_fallido": null
 }
