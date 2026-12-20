@@ -458,10 +458,12 @@
     "La sombra de la Catedral Metropolitana, CDMX",
     "La bruja del mercado de la Merced en CDMX",
     "La casa de las brujas de Mixcoac, CDMX",
-    "El duende del Callejón del Beso, Guanajuato, Guanajuato"
+    "El duende del Callejón del Beso, Guanajuato, Guanajuato",
+    "El encuentro con los grises en el desierto de Sonora",
+    "El aparecido en el callejón del Beso, Guanajuato"
   ],
-  "ultimo_tema": "El duende del Callejón del Beso, Guanajuato, Guanajuato",
+  "ultimo_tema": "El aparecido en el callejón del Beso, Guanajuato",
   "reintentar_en_siguiente": false,
-  "ultima_publicacion_exitosa": "2026-12-19T18:28:42.048071",
+  "ultima_publicacion_exitosa": "2026-12-20T00:00:58.850716",
   "ultimo_intento_fallido": null
 }
