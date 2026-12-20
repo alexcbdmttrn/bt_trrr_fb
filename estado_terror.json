@@ -460,10 +460,12 @@
     "La casa de las brujas de Mixcoac, CDMX",
     "El duende del Callejón del Beso, Guanajuato, Guanajuato",
     "El encuentro con los grises en el desierto de Sonora",
-    "El aparecido en el callejón del Beso, Guanajuato"
+    "El aparecido en el callejón del Beso, Guanajuato",
+    "El niño que ve muertos en San Juan del Río",
+    "El aparecido del Pueblito de Tequisquiapan, Querétaro"
   ],
-  "ultimo_tema": "El aparecido en el callejón del Beso, Guanajuato",
+  "ultimo_tema": "El aparecido del Pueblito de Tequisquiapan, Querétaro",
   "reintentar_en_siguiente": false,
-  "ultima_publicacion_exitosa": "2026-12-20T00:00:58.850716",
+  "ultima_publicacion_exitosa": "2026-12-20T05:43:10.508288",
   "ultimo_intento_fallido": null
 }
